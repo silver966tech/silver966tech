@@ -1,16 +1,19 @@
-## Hi there 👋
+# SILVER — AI Tools Lab 🧪
 
-<!--
-**silver966tech/silver966tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> I don't just try AI tools — I put each one on trial, then write its prescription.
 
-Here are some ideas to get you started:
+I'm a tech content creator from Saudi Arabia. My series **"Rishta SILVER"** (روشتة سيلفر) reviews AI tools like a doctor's prescription:
+- **Diagnosis** — the problem you face
+- **Medicine** — the right AI tool for it
+- **Dosage** — how to use it, step by step
+- **Side effects** — the honest downsides nobody mentions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 In the lab right now
+- AI video generation & editing
+- AI image design & character consistency
+- Automation workflows for creators
+
+## 📺 Watch & follow
+- YouTube: https://www.youtube.com/@silver966tech
+- Instagram: https://www.instagram.com/silver.966
+- X: https://x.com/yousefsh16
